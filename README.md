@@ -18,7 +18,7 @@ The site keeps three sections:
 - **Research** — unpublished research projects with limitations stated explicitly.
 - **Skills** — languages, machine learning, data and finance capabilities.
 
-There is no build step, framework dependency or local server requirement. The page uses JetBrains Mono and Inter from Google Fonts, with a system-font fallback when the CDN is unavailable.
+There is no build step, framework dependency or local server requirement. The page uses system sans-serif and monospace fonts, with no external font dependency.
 
 ## Featured work
 
@@ -60,7 +60,7 @@ Edit the relevant HTML in `index.html`:
 - Project cards: the `#projects` section.
 - Research cards: the `#research` section.
 - Skills: the `#skills` section.
-- Colours and responsive behaviour: the CSS variables and media queries near the top of the file.
+- Typography, grayscale palette and responsive behaviour: the CSS variables and media queries near the top of the file.
 
 Public repository links should only be added when the repository is intended for public viewing. Private projects can be described without linking their repository URLs.
 
