@@ -59,7 +59,7 @@ main { padding: 36px 0 56px; }
 .grid { display: grid; grid-template-columns: repeat(2, 1fr); gap: 16px; }
 @media (max-width: 760px) { .grid { grid-template-columns: 1fr; } }
 .card { border: 1px solid var(--border); border-radius: var(--radius); background: var(--panel); padding: 18px; display: flex; flex-direction: column; gap: 10px; }
-.card h3 { font: 600 15px/1.35 var(--mono); }
+.card h3 { font: 600 15px/1.35 var(--mono); overflow-wrap: anywhere; }
 .card h3 a { color: var(--text); border-bottom: 1px solid var(--border-strong); }
 .card h3 a:hover { color: var(--text); border-color: var(--text); }
 .card p { color: var(--dim); font-size: 14px; }
@@ -88,6 +88,26 @@ main { padding: 36px 0 56px; }
 .method-note ul { list-style: disc; padding-left: 20px; margin-top: 8px; }
 .method-note li + li { margin-top: 4px; }
 .footer-cta { margin-bottom: 16px; color: var(--dim); }
+
+@media (max-width: 760px) {
+  .wrap { padding-left: 16px; padding-right: 16px; }
+  .hero { padding: 44px 0 28px; }
+  .name { font-size: clamp(30px, 11vw, 44px); }
+  .intro { font-size: 15px; }
+  .bar-inner { align-items: flex-start; padding-top: 8px; padding-bottom: 8px; }
+  .tabs { width: 100%; gap: 6px; }
+  .tab { flex: 1 1 0; padding: 8px 10px; text-align: center; }
+  .links { width: 100%; flex-wrap: wrap; gap: 6px 14px; font-size: 12px; }
+  main { padding-top: 26px; }
+  .card { padding: 15px; }
+}
+
+@media (max-width: 420px) {
+  .quick-facts { display: block; }
+  .quick-facts span { display: block; margin-top: 5px; }
+  .skills > div { padding: 14px; }
+  .skills li { padding: 5px 0; }
+}
 
 footer { border-top: 1px solid var(--border); padding: 24px 0 40px; font: 12px var(--mono); color: var(--faint); }
 
