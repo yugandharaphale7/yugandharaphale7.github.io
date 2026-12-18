@@ -9,7 +9,7 @@ Live site: [yugandharaphale7.github.io](https://yugandharaphale7.github.io/)
 The portfolio is a lightweight static GitHub Pages site:
 
 - `index.html` contains the complete layout, styling, content and tab behaviour.
-- `YugandharAphaleResume.pdf` is the downloadable resume.
+- `YugandharAphaleResume.pdf` is the downloadable academic CV.
 - `LICENSE` contains the MIT license.
 
 The site keeps three sections:
