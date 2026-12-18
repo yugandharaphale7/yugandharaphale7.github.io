@@ -1,61 +1,79 @@
-# Portfolio — deployment & customization
+# Yugandhar Aphale — Portfolio
 
-Single file: `index.html`. No build step, no dependencies except two Google
-Fonts (JetBrains Mono, Inter) loaded via CDN.
+Personal portfolio for Yugandhar Aphale, a Computer Science and Engineering (Data Science) student focused on quantitative finance, machine learning, data engineering and reproducible financial research.
 
-## Deploy to GitHub Pages (2 minutes)
+Live site: [yugandharaphale7.github.io](https://yugandharaphale7.github.io/)
 
-**Option A — project page**
-1. Create a new repo, e.g. `portfolio`.
-2. Add this `index.html` to the repo root, commit, push.
-3. Repo → **Settings → Pages** → Source: `Deploy from a branch` → Branch:
-   `main` / `(root)` → Save.
-4. Your site is live at `https://<your-username>.github.io/portfolio/`.
+## Structure
 
-**Option B — root/profile page**
-1. Create a repo named exactly `<your-username>.github.io`.
-2. Add `index.html` to the root, commit, push.
-3. Pages is enabled automatically. Live at `https://<your-username>.github.io/`.
+The portfolio is a lightweight static GitHub Pages site:
 
-## Customize
+- `index.html` contains the complete layout, styling, content and tab behaviour.
+- `YugandharAphaleResume.pdf` is the downloadable resume.
+- `LICENSE` contains the MIT license.
 
-Everything content-related lives directly in `index.html`, in plain HTML —
-search for the section you want to change (`id="projects"`,
-`id="experience"`, etc.) and edit the text in place.
+The site keeps three sections:
 
-A few things are centralized for convenience — find the `CONFIG` object near
-the bottom of the file (inside the `<script>` tag) and fill in:
+- **Projects** — quantitative finance, data science, applied AI and analytical systems.
+- **Research** — unpublished research projects with limitations stated explicitly.
+- **Skills** — languages, machine learning, data and finance capabilities.
 
-```js
-var CONFIG = {
-  name: "Yugandhar Aphale",
-  email: "you@example.com",       // → powers the Contact panel + mailto link
-  github: "yourusername",         // → powers Contact link + the live Activity heatmap
-  linkedin: "yourusername",       // → powers Contact link
-  resumeUrl: "#",                 // → link to a hosted resume PDF
-  docsUrl: "#"
-};
+There is no build step, framework dependency or local server requirement. The page uses JetBrains Mono and Inter from Google Fonts, with a system-font fallback when the CDN is unavailable.
+
+## Featured work
+
+The portfolio includes approved public repository links for:
+
+- [DCF Valuation and Scenario Engine](https://github.com/yugandharaphale7/dcf-valuation-module)
+- [Institutional Flow Tracker](https://github.com/yugandharaphale7/institutional_flow_tracker)
+- [Behavioral Market Reaction Lab](https://github.com/yugandharaphale7/behavioral-market-reaction-lab)
+- [NeuralLab](https://github.com/yugandharaphale7/neurallab)
+- [ScamLens](https://github.com/yugandharaphale7/scamlens), with a [live demo](https://scamlens-self.vercel.app)
+- [PROMETHEUS](https://github.com/yugandharaphale7/PROMETHEUS)
+
+It also describes selected private projects without exposing private repository URLs:
+
+- Hybrid Stock Prediction Model — Phase 1 and Phase 2
+- AI-Powered Financial Digital Twin
+- DataForge
+
+The portfolio also retains the Spirit Airlines Chapter 11 DIP and waterfall model and the two unpublished research projects.
+
+## Deploy to GitHub Pages
+
+This repository is already configured as the root profile site for `yugandharaphale7`.
+
+For a new deployment or fork:
+
+1. Create a repository named exactly `<username>.github.io`.
+2. Put `index.html` and any linked assets in the repository root.
+3. Open **Settings → Pages**.
+4. Select **Deploy from a branch**, choose `main`, and choose `/ (root)`.
+5. Save. The site will be available at `https://<username>.github.io/`.
+
+## Updating content
+
+Edit the relevant HTML in `index.html`:
+
+- Header and positioning: `.hero` and the introductory paragraph.
+- Contact links: the navigation inside `.bar`.
+- Project cards: the `#projects` section.
+- Research cards: the `#research` section.
+- Skills: the `#skills` section.
+- Colours and responsive behaviour: the CSS variables and media queries near the top of the file.
+
+Public repository links should only be added when the repository is intended for public viewing. Private projects can be described without linking their repository URLs.
+
+## Validation checklist
+
+Before pushing an update:
+
+```bash
+# Check that the HTML is present and the resume exists
+ test -s index.html && test -s YugandharAphaleResume.pdf
+
+# Check that the public links use the intended repositories
+ grep -nE 'github.com/yugandharaphale7|scamlens-self.vercel.app' index.html
 ```
 
-Set `github` to your real username to turn on the live activity panel (it
-calls the public GitHub events API client-side — no key needed).
-
-### Things left as placeholders on purpose
-- Project repository / demo / documentation links (marked "— add link")
-- Backtest performance figures for the two trading-system projects (marked
-  "pending final computation") — fill these in once you have real numbers,
-  don't leave placeholder stats that look computed
-- Publication link once the paper has a hosted PDF/DOI
-- Resume PDF URL
-
-## Hidden details already built in
-- Terminal command bar — press `/` anywhere, or `T` to toggle. Try `help`,
-  `about`, `projects`, `resume`, and `sudo hire yugandhar`.
-- Live IST + UTC clock in the nav.
-- Scroll-triggered panel reveals, respecting `prefers-reduced-motion`.
-- GitHub activity heatmap (once `CONFIG.github` is set).
-
-## Performance
-No JS frameworks, no animation libraries, no images to optimize. Should sit
-comfortably in the high-90s on Lighthouse across the board once fonts are
-cached.
+GitHub Pages serves the site directly from the `main` branch; no package installation is required.
