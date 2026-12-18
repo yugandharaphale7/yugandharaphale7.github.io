@@ -18,7 +18,9 @@ The site keeps three sections:
 - **Research** — unpublished research projects with limitations stated explicitly.
 - **Skills** — languages, machine learning, data and finance capabilities.
 
-There is no build step, framework dependency or local server requirement. The page uses system sans-serif and monospace fonts, with no external font dependency.
+Projects are ordered by the latest commit in their associated repository, with the newest work first. The Spirit Airlines model is an independent Excel project and is listed after the repository-backed projects because it has no repository activity date in this site.
+
+There is no build step, framework dependency or local server requirement. The page uses a flat black-and-white palette with system sans-serif and monospace fonts, and has no external font dependency.
 
 ## Featured work
 

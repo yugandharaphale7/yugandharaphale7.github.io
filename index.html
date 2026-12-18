@@ -5,15 +5,15 @@
 <meta name="viewport" content="width=device-width, initial-scale=1.0">
 <title>Yugandhar Aphale: Finance and Data Science</title>
 <meta name="description" content="Yugandhar Aphale builds valuation models, trading signal systems and market research in Python.">
-<meta name="theme-color" content="#ffffff">
-<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%23ffffff'/%3E%3Crect x='6' y='13' width='14' height='4' fill='%23111111'/%3E%3C/svg%3E">
+<meta name="theme-color" content="#0b0b0b">
+<link rel="icon" href="data:image/svg+xml,%3Csvg xmlns='http://www.w3.org/2000/svg' viewBox='0 0 32 32'%3E%3Crect width='32' height='32' fill='%230b0b0b'/%3E%3Crect x='6' y='13' width='14' height='4' fill='%23ffffff'/%3E%3C/svg%3E">
 <style>
 *, *::before, *::after { box-sizing: border-box; margin: 0; padding: 0; }
 :root {
-  --bg: #ffffff; --panel: #fafafa; --inset: #f3f3f3;
-  --border: #d9d9d9; --border-strong: #9b9b9b;
-  --text: #151515; --dim: #4d4d4d; --faint: #707070;
-  --accent: #151515;
+  --bg: #0b0b0b; --panel: #111111; --inset: #181818;
+  --border: #303030; --border-strong: #686868;
+  --text: #f3f3f3; --dim: #b7b7b7; --faint: #858585;
+  --accent: #ffffff;
   --mono: ui-monospace, SFMono-Regular, Menlo, Consolas, monospace;
   --sans: system-ui, -apple-system, BlinkMacSystemFont, "Segoe UI", sans-serif;
   --radius: 2px;
@@ -65,6 +65,7 @@ main { padding: 36px 0 56px; }
 .card p { color: var(--dim); font-size: 14px; }
 .card .note { color: var(--faint); font-size: 13px; }
 .card .repo { font: 11px var(--mono); color: var(--faint); }
+.card .date { font: 11px var(--mono); color: var(--faint); }
 .chips { display: flex; flex-wrap: wrap; gap: 6px; margin-top: auto; padding-top: 4px; }
 .chip { font: 11px var(--mono); color: var(--dim); background: var(--inset); border: 1px solid var(--border); padding: 3px 8px; border-radius: 2px; }
 .badge { align-self: flex-start; font: 10.5px var(--mono); padding: 3px 8px; border-radius: 2px; border: 1px solid; }
@@ -123,61 +124,35 @@ footer { border-top: 1px solid var(--border); padding: 24px 0 40px; font: 12px v
 <main class="wrap">
 
   <section id="projects" role="tabpanel" aria-labelledby="tab-projects">
-    <p class="lead">Ten completed projects across quantitative finance, machine learning, data analysis and applied AI.</p>
+    <p class="lead">Ten projects, ordered by the latest repository activity. Dates refer to the latest commit in the associated repository.</p>
     <div class="grid">
 
       <article class="card">
-        <span class="badge done">completed</span>
-        <h3><a href="https://github.com/yugandharaphale7/dcf-valuation-module" target="_blank" rel="noopener">DCF Valuation and Scenario Engine</a></h3>
-        <p>Valuation terminal for NSE stocks. Ten-year DCF, correlated Monte Carlo, tornado sensitivity and peer comparison, with model-risk flags shown in the interface.</p>
-        <p class="repo">public repository</p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">NumPy</span><span class="chip">SciPy</span><span class="chip">Plotly.js</span></div>
+        <span class="badge done">completed</span><span class="date">14 Dec 2026</span>
+        <h3><a href="https://github.com/yugandharaphale7/PROMETHEUS" target="_blank" rel="noopener">PROMETHEUS</a></h3>
+        <p>Local personal-intelligence system with a Python backend, SQLite memory, provider-independent AI adapter and interactive Three.js interface. Computer actions are proposed first and require explicit approval.</p>
+        <p class="note">V1 supports one read-only filesystem action and marks unavailable subsystems honestly.</p><p class="repo">public repository</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">SQLite</span><span class="chip">Three.js</span><span class="chip">Security</span></div>
       </article>
 
       <article class="card">
-        <span class="badge private">private project</span>
+        <span class="badge private">private project</span><span class="date">08 Dec 2026</span>
         <h3>Hybrid Stock Prediction Model — Phase 1 &amp; Phase 2</h3>
         <p>End-to-end NSE/BSE research terminal combining DCF valuation, Random Forest direction and confidence, OBV smart-money flow, relative volume and market-regime filtering into a confluence score.</p>
-        <p class="note">Private repositories; no public source link. Includes terminal and Bloomberg-style web dashboards, ATR-based risk controls and strongest-first allocation.</p>
+        <p class="note">Private repositories; no public source link. Includes terminal and Bloomberg-style web dashboards, ATR risk controls and strongest-first allocation.</p>
         <div class="chips"><span class="chip">Python</span><span class="chip">Random Forest</span><span class="chip">DCF</span><span class="chip">OBV</span><span class="chip">Risk management</span></div>
       </article>
 
       <article class="card">
-        <span class="badge private">private project</span>
-        <h3>AI-Powered Financial Digital Twin</h3>
-        <p>Streamlit research application for NSE equities using a leakage-safe Ridge baseline, cached market and fundamental data, one bounded local-LLM adjustment and a transparent simulation layer.</p>
-        <p class="note">Private repository; no public source link. Uses chronological holdout evaluation and falls back visibly when the local model is unavailable.</p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Streamlit</span><span class="chip">Ridge</span><span class="chip">yfinance</span><span class="chip">LLM APIs</span></div>
+        <span class="badge private">private project</span><span class="date">07 Dec 2026</span>
+        <h3>DataForge</h3>
+        <p>Python-first analytical workbench for profiling uploaded data, reviewing opt-in cleaning actions, exploring statistics, training explicitly configured models and exporting evidence-backed results.</p>
+        <p class="note">Private repository; no public source link. Built around transparent transformations, held-out evaluation and explicit limitations.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Streamlit</span><span class="chip">pandas</span><span class="chip">scikit-learn</span><span class="chip">Data quality</span></div>
       </article>
 
       <article class="card">
-        <span class="badge done">completed</span>
-        <h3><a href="https://github.com/yugandharaphale7/institutional_flow_tracker" target="_blank" rel="noopener">Institutional Flow Tracker</a></h3>
-        <p>Combines public exchange data into a daily accumulation or distribution score per stock, tested by information coefficient and quintile spread.</p>
-        <p class="note">Uses PCA and regression composites with explicit coverage and lag limitations. Synthetic validation is available; live market testing is the next step.</p>
-        <p class="repo">public repository</p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">PCA</span><span class="chip">Regression</span><span class="chip">Factor validation</span></div>
-      </article>
-
-      <article class="card">
-        <span class="badge done">completed</span>
-        <h3>Spirit Airlines Ch. 11: DIP and Waterfall Model</h3>
-        <p>Six-tab Excel model of a real bankruptcy: 13-week liquidity, DIP sizing and an Absolute Priority waterfall.</p>
-        <p class="stat">Base case: Convertible Notes are the fulcrum security at 24.9% recovery.</p>
-        <div class="chips"><span class="chip">Excel</span><span class="chip">Financial modelling</span><span class="chip">SEC filings</span></div>
-      </article>
-
-      <article class="card">
-        <span class="badge done">completed</span>
-        <h3><a href="https://github.com/yugandharaphale7/behavioral-market-reaction-lab" target="_blank" rel="noopener">Behavioral Market Reaction Lab</a></h3>
-        <p>Reproducible observational event-study pipeline examining whether financial-news sentiment, novelty, repetition and information intensity are associated with returns, abnormal returns, volatility and recovery behaviour.</p>
-        <p class="note">Explicitly observational; it does not claim causality or stock-price prediction.</p>
-        <p class="repo">public repository</p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Event study</span><span class="chip">OLS</span><span class="chip">Streamlit</span></div>
-      </article>
-
-      <article class="card">
-        <span class="badge done">completed</span>
+        <span class="badge done">completed</span><span class="date">05 Dec 2026</span>
         <h3><a href="https://github.com/yugandharaphale7/neurallab" target="_blank" rel="noopener">NeuralLab</a></h3>
         <p>Interactive neural-network playground that exposes forward propagation, backpropagation, SGD updates, decision surfaces, training history and neuron-level values instead of treating the model as a black box.</p>
         <p class="repo">public repository</p>
@@ -185,29 +160,51 @@ footer { border-top: 1px solid var(--border); padding: 24px 0 40px; font: 12px v
       </article>
 
       <article class="card">
-        <span class="badge done">completed</span>
+        <span class="badge done">completed</span><span class="date">14 Oct 2026</span>
+        <h3><a href="https://github.com/yugandharaphale7/behavioral-market-reaction-lab" target="_blank" rel="noopener">Behavioral Market Reaction Lab</a></h3>
+        <p>Reproducible observational event-study pipeline examining whether financial-news sentiment, novelty, repetition and information intensity are associated with returns, abnormal returns, volatility and recovery behaviour.</p>
+        <p class="note">Explicitly observational; it does not claim causality or stock-price prediction.</p><p class="repo">public repository</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Event study</span><span class="chip">OLS</span><span class="chip">Streamlit</span></div>
+      </article>
+
+      <article class="card">
+        <span class="badge done">completed</span><span class="date">02 Oct 2026</span>
         <h3><a href="https://github.com/yugandharaphale7/scamlens" target="_blank" rel="noopener">ScamLens</a></h3>
-        <p>Investor-safety and financial-content-literacy assistant for Indian retail investors. Extracts claims from text, screenshots and public webpages, explains warning signs and recommends safer verification steps without giving investment advice.</p>
-        <p class="note"><a href="https://scamlens-self.vercel.app" target="_blank" rel="noopener">Live demo</a> available.</p>
-        <p class="repo">public repository</p>
+        <p>Investor-safety and financial-content-literacy assistant for Indian retail investors. Extracts claims from text, screenshots and public webpages, explains warning signs and recommends safer verification steps.</p>
+        <p class="note"><a href="https://scamlens-self.vercel.app" target="_blank" rel="noopener">Live demo</a> available.</p><p class="repo">public repository</p>
         <div class="chips"><span class="chip">Next.js</span><span class="chip">TypeScript</span><span class="chip">Gemini</span><span class="chip">Safety UX</span></div>
       </article>
 
       <article class="card">
-        <span class="badge done">completed</span>
-        <h3><a href="https://github.com/yugandharaphale7/PROMETHEUS" target="_blank" rel="noopener">PROMETHEUS</a></h3>
-        <p>Local personal-intelligence system with a Python backend, SQLite memory, provider-independent AI adapter and interactive Three.js neural globe. Computer actions are proposed first and require explicit approval before execution.</p>
-        <p class="note">V1 deliberately supports one read-only filesystem action and marks unavailable subsystems honestly.</p>
-        <p class="repo">public repository</p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">FastAPI</span><span class="chip">SQLite</span><span class="chip">Three.js</span><span class="chip">Security</span></div>
+        <span class="badge private">private project</span><span class="date">09 Sep 2026</span>
+        <h3>AI-Powered Financial Digital Twin</h3>
+        <p>Streamlit research application for NSE equities using a leakage-safe Ridge baseline, cached market and fundamental data, one bounded local-LLM adjustment and a transparent simulation layer.</p>
+        <p class="note">Private repository; no public source link. Uses chronological holdout evaluation and falls back visibly when the local model is unavailable.</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Streamlit</span><span class="chip">Ridge</span><span class="chip">yfinance</span><span class="chip">LLM APIs</span></div>
       </article>
 
       <article class="card">
-        <span class="badge private">private project</span>
-        <h3>DataForge</h3>
-        <p>Python-first analytical workbench for profiling uploaded data, reviewing opt-in cleaning actions, exploring statistics, training explicitly configured models and exporting evidence-backed results.</p>
-        <p class="note">Private repository; no public source link. Built around transparent transformations, held-out evaluation and explicit limitations.</p>
-        <div class="chips"><span class="chip">Python</span><span class="chip">Streamlit</span><span class="chip">pandas</span><span class="chip">scikit-learn</span><span class="chip">Data quality</span></div>
+        <span class="badge done">completed</span><span class="date">12 Aug 2026</span>
+        <h3><a href="https://github.com/yugandharaphale7/institutional_flow_tracker" target="_blank" rel="noopener">Institutional Flow Tracker</a></h3>
+        <p>Combines public exchange data into a daily accumulation or distribution score per stock, tested by Information Coefficient and quintile spread.</p>
+        <p class="note">Uses PCA and regression composites with explicit coverage and lag limitations. Synthetic validation is available; live market testing is the next step.</p><p class="repo">public repository</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">PCA</span><span class="chip">Regression</span><span class="chip">Factor validation</span></div>
+      </article>
+
+      <article class="card">
+        <span class="badge done">completed</span><span class="date">08 Aug 2026</span>
+        <h3><a href="https://github.com/yugandharaphale7/dcf-valuation-module" target="_blank" rel="noopener">DCF Valuation and Scenario Engine</a></h3>
+        <p>Valuation terminal for NSE stocks. Ten-year DCF, correlated Monte Carlo, tornado sensitivity and peer comparison, with model-risk flags shown in the interface.</p>
+        <p class="repo">public repository</p>
+        <div class="chips"><span class="chip">Python</span><span class="chip">Flask</span><span class="chip">NumPy</span><span class="chip">SciPy</span><span class="chip">Plotly.js</span></div>
+      </article>
+
+      <article class="card">
+        <span class="badge done">completed</span><span class="date">Independent model</span>
+        <h3>Spirit Airlines Ch. 11: DIP and Waterfall Model</h3>
+        <p>Six-tab Excel model of a real bankruptcy: 13-week liquidity, DIP sizing and an Absolute Priority waterfall.</p>
+        <p class="stat">Base case: Convertible Notes are the fulcrum security at 24.9% recovery.</p>
+        <div class="chips"><span class="chip">Excel</span><span class="chip">Financial modelling</span><span class="chip">SEC filings</span></div>
       </article>
 
     </div>
